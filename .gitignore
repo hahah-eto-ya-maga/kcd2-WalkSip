@@ -1,0 +1,5 @@
+/dist/
+/backup/
+/assets/**/*.pak
+__pycache__/
+*.pyc

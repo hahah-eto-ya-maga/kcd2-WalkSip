@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kcd_mod><info>
+  <name>WalkSip</name>
+  <modid>walksip</modid>
+  <description>First-person drinking animation for beer consumed from the inventory.</description>
+  <author>WalkSip</author>
+  <version>0.16.5</version>
+  <created_on>2026-12-19</created_on>
+  <modifies_level>false</modifies_level>
+</info></kcd_mod>
